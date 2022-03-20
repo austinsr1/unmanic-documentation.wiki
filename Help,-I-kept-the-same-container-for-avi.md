@@ -13,7 +13,7 @@ done" >/usr/local/bin/remux.sh
 
 chmod 755 /usr/local/bin/remux.sh
 
-
+Now, we have a command called remux.sh that will do a remux and copy the contents of the .avi file into a .mp4 file that will now be playable from your frontends.
 
 
 
